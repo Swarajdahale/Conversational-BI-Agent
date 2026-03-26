@@ -1,0 +1,2 @@
+# Minimal dependencies for the Conversational BI Agent project.
+
